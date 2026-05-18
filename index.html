@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="style.css" rel="stylesheet" />
+        <script src="script.js" defer></script>
+        <title>Document</title>
+    </head>
+    <body>
+        <dialog>
+            <form method="dialog">
+                <div class="dialog-section">
+                    <label for="player-1-name">Player 1 Name:</label>
+                    <input type="text" id="player-1-name" value="Player 1" />
+                </div>
+
+                <div class="dialog-section">
+                    <label for="player-2-name">Player 2 Name:</label>
+                    <input type="text" id="player-2-name" value="Player 2" />
+                </div>
+                <button id="start-game-btn">Start Game</button>
+            </form>
+        </dialog>
+        <h1 id="display-text"></h1>
+        <div id="container"></div>
+        <div class="button-section">
+            <button id="change-player-btn">Change Player</button>
+            <button id="reset-btn">RESET</button>
+        </div>
+    </body>
+</html>
